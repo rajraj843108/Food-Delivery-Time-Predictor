@@ -90,6 +90,14 @@ footer {
 
 /* ---------- Section Heading ---------- */
 
+.card-description-text {
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
 .section-title {
     color: white;
     font-size: 22px;
@@ -199,7 +207,13 @@ st.markdown(
 # =========================================================
 
 st.markdown(
-    '<div class="input-card">',
+    '''
+    <div class="input-card">
+        <div class="card-description-text">
+            Enter your order details and let the ML model estimate your delivery time.
+        </div>
+    </div>
+    ''',
     unsafe_allow_html=True
 )
 
@@ -280,8 +294,6 @@ predict = st.button("🚀 Predict Delivery Time")
 # =========================================================
 # INPUT CARD END
 # =========================================================
-
-st.markdown("</div>", unsafe_allow_html=True)
 
 
 # =========================================================
